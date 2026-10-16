@@ -1,4 +1,4 @@
-# 「10月8日」最高速度21.2M/S，2025年Free Clash Meta每天更新免费节点订阅地址  更新时间 2026-10-08 10:27:08
+# 「10月16日」最高速度19.7M/S，2025年Free Clash Meta每天更新免费节点订阅地址  更新时间 2026-10-16 09:42:40
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freeclashmeta.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freeclashmeta.github.io/uploads/2026/10/0-20261008.yaml
-- https://freeclashmeta.github.io/uploads/2026/10/1-20261008.yaml
-- https://freeclashmeta.github.io/uploads/2026/10/2-20261008.yaml
-- https://freeclashmeta.github.io/uploads/2026/10/3-20261008.yaml
-- https://freeclashmeta.github.io/uploads/2026/10/4-20261008.yaml
+- https://freeclashmeta.github.io/uploads/2026/10/0-20261016.yaml
+- https://freeclashmeta.github.io/uploads/2026/10/1-20261016.yaml
+- https://freeclashmeta.github.io/uploads/2026/10/2-20261016.yaml
+- https://freeclashmeta.github.io/uploads/2026/10/3-20261016.yaml
+- https://freeclashmeta.github.io/uploads/2026/10/4-20261016.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freeclashmeta.github.io/uploads/2026/10/0-20261008.txt
-- https://freeclashmeta.github.io/uploads/2026/10/1-20261008.txt
-- https://freeclashmeta.github.io/uploads/2026/10/2-20261008.txt
-- https://freeclashmeta.github.io/uploads/2026/10/3-20261008.txt
-- https://freeclashmeta.github.io/uploads/2026/10/4-20261008.txt
+- https://freeclashmeta.github.io/uploads/2026/10/0-20261016.txt
+- https://freeclashmeta.github.io/uploads/2026/10/1-20261016.txt
+- https://freeclashmeta.github.io/uploads/2026/10/2-20261016.txt
+- https://freeclashmeta.github.io/uploads/2026/10/3-20261016.txt
+- https://freeclashmeta.github.io/uploads/2026/10/4-20261016.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freeclashmeta.github.io/uploads/2026/10/20261008.json
+- https://freeclashmeta.github.io/uploads/2026/10/20261016.json
 
 ## 更多Clash节点订阅 ：
 
