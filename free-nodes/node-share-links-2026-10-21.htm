@@ -177,9 +177,9 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 精确端口分流如何提升游戏连接？</h5></div>
+    <div class="panel-heading"><h5>PassWall2 的节点测速结果会自动更新吗？</h5></div>
     <div class="panel-body">
-        Sing-box 可按端口设置流量分流规则，将游戏流量分配到低延迟节点。结合策略组使用，可保证游戏连接稳定，减少延迟和掉线，提高流畅度和网络体验。<hr />    </div>
+        PassWall2 可设置定期自动测速节点，更新延迟和可用性。结合策略组自动选择最优节点，可确保用户使用网络时始终连接到速度最快、最稳定的节点。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VLESS 相比 VMess 的主要改进是什么？</h5></div>
@@ -192,6 +192,11 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
         支持。用户可通过订阅 URL 批量更新节点，程序会自动下载并替换旧节点。定期自动更新可保证节点列表始终有效，减少手动维护的工作量，提高使用效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Hiddify Next 的主要用途是什么？</h5></div>
+    <div class="panel-body">
+        Hiddify Next 是 Hiddify 系列的新版本，集成了 VLESS、Trojan、Reality 等新型协议支持。它为用户提供一站式代理配置与分享功能，适合初学者快速上手使用。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Mihomo 的日志功能如何开启？</h5></div>
     <div class="panel-body">
         Mihomo 的日志默认关闭以节省性能。若需调试，可在配置文件中启用 `log-level: debug` 参数，日志将输出详细连接信息与错误提示，便于排查问题。<hr />    </div>
@@ -202,14 +207,9 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
         VMess 是 V2Ray 项目的核心协议，支持加密、认证和多路复用功能。它能有效防止中间人攻击和流量识别，具有较高的安全性和灵活性，是目前科学上网中最常见的加密协议之一。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 mKCP 参数如何调优以适应不稳定链路？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 精确端口分流如何提升游戏连接？</h5></div>
     <div class="panel-body">
-        mKCP 有多个参数如 mtu、tinterval、uplink/downlink 等，可通过降低 mtu 与增大 mtu 重试间隔来适应高丢包场景；启用 FEC 与调整窗口大小能提高容错性，最终需在实际网络环境中逐步调试获得最佳值。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 的节点测速结果会自动更新吗？</h5></div>
-    <div class="panel-body">
-        PassWall2 可设置定期自动测速节点，更新延迟和可用性。结合策略组自动选择最优节点，可确保用户使用网络时始终连接到速度最快、最稳定的节点。<hr />    </div>
+        Sing-box 可按端口设置流量分流规则，将游戏流量分配到低延迟节点。结合策略组使用，可保证游戏连接稳定，减少延迟和掉线，提高流畅度和网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 的多节点分流如何设置？</h5></div>
@@ -217,14 +217,14 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
         可通过策略组定义不同节点用途和优先级，结合规则文件将特定域名、IP 或端口流量分流至相应节点，实现游戏、视频或网页加速，并优化整体网络性能和稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 的主要用途是什么？</h5></div>
-    <div class="panel-body">
-        Hiddify Next 是 Hiddify 系列的新版本，集成了 VLESS、Trojan、Reality 等新型协议支持。它为用户提供一站式代理配置与分享功能，适合初学者快速上手使用。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow TUN 模式与 SOCKS5 的差别？</h5></div>
     <div class="panel-body">
-        TUN 模式拦截系统 IP 层流量，实现全局代理；SOCKS5 代理只影响支持代理的应用。TUN 适合全局加速，如游戏、视频和浏览器流量，提高网络稳定性和覆盖范围。    </div>
+        TUN 模式拦截系统 IP 层流量，实现全局代理；SOCKS5 代理只影响支持代理的应用。TUN 适合全局加速，如游戏、视频和浏览器流量，提高网络稳定性和覆盖范围。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 的 mKCP 参数如何调优以适应不稳定链路？</h5></div>
+    <div class="panel-body">
+        mKCP 有多个参数如 mtu、tinterval、uplink/downlink 等，可通过降低 mtu 与增大 mtu 重试间隔来适应高丢包场景；启用 FEC 与调整窗口大小能提高容错性，最终需在实际网络环境中逐步调试获得最佳值。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -254,11 +254,11 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
     <div class="panel-body">
         <div class="row">
             <div class="text-center">
-                <a href="javascript:;" class="js_to" data-url="https://c.kilxs.cn/?path=register&code=" data-type="Xingchen" data-code="tlc6gYYx" target="_blank">
+                <a href="javascript:;" class="js_to" data-url="https://xc1.luniu8.com/?code=" data-type="Xingchen" data-code="tlc6gYYx" target="_blank">
                     <img src="/assets/website/img/G/xingchen.webp" class="avatar" alt="星辰机场">
                 </a>
                 <dl>
-                    <dt><a href="javascript:;" class="js_to" data-url="https://c.kilxs.cn/?path=register&code=" data-type="Xingchen" data-code="tlc6gYYx" target="_blank">星辰机场</a></dt>
+                    <dt><a href="javascript:;" class="js_to" data-url="https://xc1.luniu8.com/?code=" data-type="Xingchen" data-code="tlc6gYYx" target="_blank">星辰机场</a></dt>
                     <dd>
                         <p>【包年送2个月】</p><p>1、购买入门版年付套餐额外送2个月，共14个月，只要99元！！！</p><p>2、购买“至尊天皇”年付套餐，额外送2个月，只要299元！！！</p><p>3、购买其他包月类套餐中的年付，同样送2个月！！！</p><p>错过要再等一年！！</p>                    </dd>
                 </dl>
@@ -272,16 +272,16 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-9-19.htm" title="「9月19日」最高速度20M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月19日」最高速度20M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-5.htm" title="「10月5日」最高速度21.7M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「10月5日」最高速度21.7M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-2-node-share.htm" title="「9月2日」最高速度22.4M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月2日」最高速度22.4M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-18-free-subscribe-node.htm" title="「9月18日」最高速度20.8M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月18日」最高速度20.8M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-9-15.htm" title="「9月15日」最高速度20.8M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月15日」最高速度20.8M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-9-7.htm" title="「9月7日」最高速度18.5M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月7日」最高速度18.5M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-9-3.htm" title="「9月3日」最高速度18.7M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月3日」最高速度18.7M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-9-17.htm" title="「9月17日」最高速度22.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月17日」最高速度22.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-8-free-node-subscribe.htm" title="「9月8日」最高速度19.4M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月8日」最高速度19.4M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-10-17.htm" title="「10月17日」最高速度20.3M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「10月17日」最高速度20.3M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-10-node-share.htm" title="「9月10日」最高速度22.5M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月10日」最高速度22.5M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-22-node-share.htm" title="「10月22日」最高速度22.3M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「10月22日」最高速度22.3M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-9-25.htm" title="「9月25日」最高速度18.1M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月25日」最高速度18.1M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-subscribe-node.htm" title="「10月14日」最高速度21.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「10月14日」最高速度21.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-9-13.htm" title="「9月13日」最高速度22.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月13日」最高速度22.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-30-free-node-subscribe.htm" title="「9月30日」最高速度22.3M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月30日」最高速度22.3M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-26-free-subscribe-node.htm" title="「9月26日」最高速度21.2M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月26日」最高速度21.2M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-9-9.htm" title="「9月9日」最高速度18.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月9日」最高速度18.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-16-free-subscribe-node.htm" title="「9月16日」最高速度18.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「9月16日」最高速度18.9M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-16-free-subscribe-node.htm" title="「10月16日」最高速度21.8M/S，2025年Free Clash Meta每天更新免费节点订阅地址">「10月16日」最高速度21.8M/S，2025年Free Clash Meta每天更新免费节点订阅地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -293,7 +293,7 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">22</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">29</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">29</span> <a href="/date/2026-09/" title="2026-09 归档">2026-09</a></h4>
@@ -325,7 +325,7 @@ make clean &amp;&amp; make</pre></div><h3>7.2 社区协作网络</h3><p class="d
                         <a href="/privacy.htm">隐私申明</a> |
                         <a href="/sitemap.xml">网站地图</a>
                     </p>
-                                        <div>特别推荐：<b><a href="javascript:;" class="js_to" data-url="https://c.kilxs.cn/?path=register&code=" data-type="Xingchen" data-code="tlc6gYYx" target="_blank">星辰机场</a></b> <p>【包年送2个月】</p><p>1、购买入门版年付套餐额外送2个月，共14个月，只要99元！！！</p><p>2、购买“至尊天皇”年付套餐，额外送2个月，只要299元！！！</p><p>3、购买其他包月类套餐中的年付，同样送2个月！！！</p><p>错过要再等一年！！</p></div>
+                                        <div>特别推荐：<b><a href="javascript:;" class="js_to" data-url="https://xc1.luniu8.com/?code=" data-type="Xingchen" data-code="tlc6gYYx" target="_blank">星辰机场</a></b> <p>【包年送2个月】</p><p>1、购买入门版年付套餐额外送2个月，共14个月，只要99元！！！</p><p>2、购买“至尊天皇”年付套餐，额外送2个月，只要299元！！！</p><p>3、购买其他包月类套餐中的年付，同样送2个月！！！</p><p>错过要再等一年！！</p></div>
                                                 Free Clash Meta免费节点分享站 版权所有
                             <br />
                             Powered by WordPress
